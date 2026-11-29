@@ -1,0 +1,6 @@
+{
+  "name": "MediCheck – Smart Medicine Verification & Expiry Alert System",
+  "description": "AI-powered medicine packaging OCR, trusted reference verification, and smart expiry alert tracking platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
